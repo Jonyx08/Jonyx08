@@ -3,9 +3,6 @@
   Full-Stack Developer Student • React, Node.js & PostgreSQL
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Jonyx08&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views"/>
-</p>
 
 - Currently studying **full-stack web development**
 - Learning **React, TypeScript, PostgreSQL, Linux and Bootstrap**
