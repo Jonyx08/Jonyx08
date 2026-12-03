@@ -5,7 +5,7 @@
 
 
 - Currently studying **full-stack web development**
-- Learning **React, TypeScript, PostgreSQL, Linux and Bootstrap**
+- Learning **React, Angular, TypeScript, PostgreSQL, Linux**
 - Open to collaborate on **JavaScript / TypeScript projects**
 - Exploring **databases and REST APIs**
 - Growing alongside teammates
