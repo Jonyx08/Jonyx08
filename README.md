@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Jonathan</h1>
 <p align="center">
-  Full-Stack Developer Student • React, Node.js & PostgreSQL
+  Full-Stack Developer Student • TypeScript, Angular, React, Node.js & PostgreSQL
 </p>
 
 
@@ -15,7 +15,7 @@
 ### Languages and Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgres,mongodb,vite,pnpm,linux" alt="Languages and Tools" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react,tailwind,nodejs,express,nestjs,postgres,prisma,mongodb,vite,pnpm,docker,linux" alt="Languages and Tools" />
 </p>
 
 ---
@@ -51,10 +51,13 @@
 ### Connect with Me
 
 <p align="center">
+  <a href="https://my-portfolio-green-nine-23.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://linkedin.com/in/jonathan-david-delao" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
   <a href="https://tiktok.com/@jon_dev" target="_blank">
     <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-  </a>
-    <a href="https://linkedin.com/in/jonathan-david-delao" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
